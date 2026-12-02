@@ -1,0 +1,27 @@
+# PlatformIO
+.pio/
+.vscode/
+
+# Build output
+build/
+*.elf
+*.bin
+*.hex
+*.o
+*.map
+*.d
+
+# Backup and local settings
+Project Backups/
+*.bak
+*.log
+*.mxproject
+
+# Proteus workspace
+*.workspace
+*.pdsprj.*
+*.pdsbak
+
+# OS files
+Thumbs.db
+.DS_Store
