@@ -95,9 +95,12 @@ docs/                     자원 배분표, 설정 비교 및 측정 근거
 
 ## 7. 시연 동영상
 
-**[제출 전 입력: 최종 YouTube URL]**
+[STM32 Sensor PWM Monitor 시연 영상](https://www.youtube.com/watch?v=dz4RQUFoshU)
 
-공개 방식: **[전체 공개 또는 비공개 + 교수님 공유 중 실제 방식 입력]**
+- 공개 방식: 전체 공개
+- 영상 길이: 4분 28초
+- Proteus 시뮬레이션 및 Nucleo-F103RB 실보드 구동
+- Analog Discovery 2를 이용한 ADC, PWM, UART 검증
 
 ## 8. 참고 자료
 
